@@ -1,6 +1,6 @@
 # TinyCookie Consent State – GTM Custom Variable
 
-A Google Tag Manager **Web Custom Variable Template** that reads consent preferences from TinyCookie and returns the consent state for individual categories or all categories.
+A Google Tag Manager **Web Custom Variable Template** that reads consent preferences from [TinyCookie](https://tinycookie.com/) and returns the consent state for individual categories or all categories.
 
 The template reads the `tinycookie_acc` cookie to determine whether consent has been granted or denied for each category. If the cookie is unavailable, it checks whether the TinyCookie global variable exists and applies a default consent state.
 
@@ -202,3 +202,17 @@ The template only reads the TinyCookie global variable. It does not execute the 
 This project is licensed under the **Apache License 2.0**.
 
 See the [LICENSE](LICENSE) file for details.
+
+## More free resources from DumbData
+
+- [GA4 Audit Tool](https://dumbdata.co/tools-and-templates/free-google-analytics-ga4-audit-tool/): find issues in your GA4 setup and data.
+- [UTM Audit Tool](https://dumbdata.co/tools-and-templates/free-utm-audit-tool/): check your campaign tagging for errors and inconsistencies.
+- [The Botler for GA4](https://dumbdata.co/tools-and-templates/google-analytics-ga4-bot-traffic-detector-analyzer/): detect and analyze bot traffic in your GA4 data.
+- [Tools and Templates](https://dumbdata.co/tools-and-templates/): measurement tools and ready-made tracking templates.
+- [GTM Custom Template Collection](https://dumbdata.co/gtm-custom-templates/): templates for web and server-side containers.
+- [Event Listeners](https://dumbdata.co/listeners/): scripts for tracking forms, chat widgets, video players and more.
+- [Worksheets](https://dumbdata.co/implementation-worksheet/): documents for planning and managing your tracking setup.
+
+## Credits
+
+Built by **Jude Nwachukwu Onyejekwe** and [DumbData](https://dumbdata.co/).
